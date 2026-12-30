@@ -1,0 +1,12 @@
+# IDE settings
+.idea/
+
+# Third-party installers and drivers
+*.zip
+*.exe
+*.lnk
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
